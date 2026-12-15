@@ -1,24 +1,6 @@
-<center><img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/56493759-4a23-4ffe-8f6f-4fc7ada8b19a" /></center>
+<img width="640" height="360" alt="Ajudador" src="https://github.com/user-attachments/assets/bb6b35bb-676b-4851-83b4-418d8352dbc9" />
 
-# Ajudador
-
-Extensão para Chrome e Firefox que curte automaticamente, **uma única vez**, o vídeo aberto no YouTube quando o canal é inscrito, a transmissão está ao vivo ou o vídeo é uma estreia.
-
-## Instalação
-
-### Firefox (temporária, para testes)
-
-1. Abra `about:debugging#/runtime/this-firefox`.
-2. Clique em **Carregar add-on temporário**.
-3. Selecione `manifest.json` nesta pasta (ou o pacote `dist/ajudador-firefox.xpi`).
-4. Recarregue as abas do YouTube que já estavam abertas.
-
-### Chrome (sem compactação)
-
-1. Abra `chrome://extensions`.<center><img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/56493759-4a23-4ffe-8f6f-4fc7ada8b19a" /></center>
-# Ajudador
-
-Extensão para Chrome e Firefox que curte automaticamente, **uma única vez**, o vídeo aberto no YouTube quando o canal é inscrito, a transmissão está ao vivo ou o vídeo é uma estreia.
+<i>Extensão para Chrome e Firefox que curte automaticamente, **uma única vez**, o vídeo aberto no YouTube quando o canal é inscrito, a transmissão está ao vivo ou o vídeo é uma estreia.</i>
 
 ## Instalação
 
