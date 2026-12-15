@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajudador</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Ajudador</h1>
+    <p class="hint">Curtida automática no vídeo aberto do YouTube.</p>
+    <label><input type="checkbox" id="enabled"> Ativar</label>
+    <label><input type="checkbox" id="subscribed"> Canais inscritos</label>
+    <label><input type="checkbox" id="live"> Ao vivo</label>
+    <label><input type="checkbox" id="premiere"> Estreias</label>
+    <p id="count" class="hint"></p>
+    <button id="clear" type="button">Limpar histórico</button>
+    <p id="status" class="hint" role="status" aria-live="polite"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

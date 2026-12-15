@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Ajudador",
+  "version": "0.1.0",
+  "description": "Curtida automática em vídeos de canais inscritos, transmissões ao vivo e estreias no YouTube.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Ajudador",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    }
+  },
+  "icons": {
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["blocklist.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ajudador@local",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
