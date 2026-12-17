@@ -6,11 +6,8 @@
 
 ### Firefox
 
-1. Abra `about:debugging#/runtime/this-firefox`.
-2. Clique em **Carregar add-on temporário**.
-3. Selecione `manifest.json` nesta pasta (ou o pacote `dist/ajudador-firefox.xpi`).
-4. Recarregue as abas do YouTube que já estavam abertas.
-
+1. Instale aqui (https://addons.mozilla.org/pt-BR/firefox/addon/ajudador/)
+   
 ### Chrome (sem compactação)
 
 1. Abra `chrome://extensions`.
@@ -63,10 +60,8 @@ Extension for Chrome and Firefox that automatically likes, **only once**, the cu
 
 ### Firefox (temporary)
 
-1. Open `about:debugging#/runtime/this-firefox`.
-2. Click **Load Temporary Add-on**.
-3. Select `manifest.json` in this folder (or the `dist/ajudador-firefox.xpi` package).
-4. Reload the YouTube tabs that were already open.
+1. Install from here: https://addons.mozilla.org/pt-BR/firefox/addon/ajudador/
+
 
 ### Chrome (unpacked)
 
